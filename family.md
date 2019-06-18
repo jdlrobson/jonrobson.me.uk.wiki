@@ -10,7 +10,7 @@ Herbert and Frieda had four children - Anthony (27th January 1951), Kathryn (my 
 ## Robson's and Bagg's
 I was quite fortunate on my father's side to be gifted two grandparents who have been a big part of my life. Joan Bagg was born on the 2nd August 1930 to Ivor Bagg (1905) and Violet Franklin. She had one sibling John Bagg.
 
-[Ian Lyall Robson](family/Ian_Lyall_Robson) born in 1928 in Port Talbot, married Joan on the 20th February 1954 (which would soon become my birthday).
+[Ian Lyall Robson](family/robson/Ian_Lyall) born in 1928 in Port Talbot, married Joan on the 20th February 1954 (which would soon become my birthday).
 
 They had two children - my father - Andrew Lyall (born Oct 1956) and Sharman Louise (born May 1960), born in Brigend and Swansea respectively.
 
