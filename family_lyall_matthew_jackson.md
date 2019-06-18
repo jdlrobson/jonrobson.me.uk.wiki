@@ -1,4 +1,10 @@
-Matthew Jackson Lyall
+Matthew Jackson Lyall lived in Sunderland. His last will was dated 7th October 1908.
+
+In it he appointed his sister Margaret Elizabeth Lyall as the public trustee (of 11 Teresa Terrace, Coatham), his nieces Isabel Newton (wife of Charles Henry Newton) and Mary Elizabeth Howells (wife of Daniel Howells of Cowbridge Road, Bridgend) and his nephew [Matthew Jackson Robson](robson_matthew_jackson) of 15th Beverley Street, Port Talbot.
+
+He left money to his sisters Martha Isabel Robson of 15th Beverley Street Port Talbot and Margaret Elizabeth Lyall. Money was also left to Mary Jane Hunter of 9 St. Georges Square.
+
+On Margaret's death it was noted that money should pass to his nephew [Adam Lyall Robson](robson_adam_lyall) of the Croft near Swansea and then down to his children. He also left similar trust funds money to his other nephews [John George Robson](robson_john_george) (later presumably known as the [Robson Trust Fund](robson_trust_fund), nephew [Matthew Jackson Robson](robson_matthew_jackson) and nieces Mary Elizabeth Howells and Isabel Newton.
 
 In the North Eastern Daily Gazette, Middlesbrough, Tuesday 18th February 1919 there was a notice regarding an auction of his things:
 "To be sold by public auction, at the Lobster Hotel, Coatham, Redcar, on Wednesday February 26th 1919 at 7.50 o'clock in the Evening precisely, subject to the General Conditions of Sale of the durham and North Yorkshire Law Society and to such Special Conditions as shall be then produced and read.
