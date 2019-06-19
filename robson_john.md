@@ -4,7 +4,7 @@ John Robson was born in 1791.
 
 He married Jane Watson, in approximately 1819 (a marriage is registered on 12th March 1820 which may be theirs).  Jane was born in 1798 in Hacey, Northumberland, England. I know very little about her heritage.
 
-They had seven children - [Robert Robson](robson_robert), John, George Watson, Thomas, Jane, Isabella and William.
+They had seven children - [Robert Robson](robson_robert), John, George Watson, Thomas, Jane, Isabella and [William](robson_william).
 
 Their first child, Robert Robson, was my ancestor (my great great great grandfather). He lived until the age of 64. Two years later, John and Jane had a second son, John. Another two years passed before George Watson was born in 1824 and then two years later they had their forth child Thomas. Thomas died an infant two months after his first birthday. Jane and Isabella followed in 1829 and 1832 respectively and William was to be their last child, born in 1834.
 
