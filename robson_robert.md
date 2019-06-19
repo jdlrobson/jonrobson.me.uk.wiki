@@ -4,7 +4,7 @@ Robert Robson was born on the 7th January 1820 in in Plessey, Newcastle, Northum
 
 In 1842 (15th May), aged 22, he married Mary Holder Oxx, a dress maker (aged 28). His marriage was registered in Newcastle on Tyne sup-registras district to Mary Holder Oxx. They married at the All-Saints Church.
 
-They had six children. Their first child was born in 1843 John George Robson (my great great grandfather). William Isaac (1845), Harriett Jane (1846), Hannah Mary Augusta (1849), Robert Amos (1851) and Frances Isabell Woodhouse (1854) followed.
+They had six children. Their first child was born in 1843 [John George Robson](robson_john_george_1843) (my great great grandfather). William Isaac (1845), Harriett Jane (1846), Hannah Mary Augusta (1849), Robert Amos (1851) and Frances Isabell Woodhouse (1854) followed.
 
 During his life he worked as a roll turner (per his daughter Frances birth and marriage certificates and 1841 and 1861 censuses) in Middlesborough and later a mechanic at an engine works (1881 census).
 
