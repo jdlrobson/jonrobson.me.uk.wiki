@@ -1,8 +1,10 @@
+Son of Robert Robson and Mary Holder Oxx. He was my great great grandfather.
+
 John George was born 2nd March 1843 in Middlesex, York.
 
 During his life he worked as a roll turner in the steel works (1881 census) and he married Martha Isabell Lyall.
 
-Together, they had seven children, Isabell (1865 in Middlesbro) , Robert William (1867 in Middlesbro), [Adam Lyall ](robson_adam_lyall) (1870 in Darlington, Durham), Margaret Elizabeth (1873 in Darlington), Mary Elizabeth (1876 in Darlington), Matthew Jackson (1878 in Middlesbro) and [John George](robson_john_george_1843) (1884 in Workington).
+Together, they had seven children, Isabell (1865 in Middlesbro) , Robert William (1867 in Middlesbro), [Adam Lyall ](robson_adam_lyall) (1870 in Darlington, Durham), Margaret Elizabeth (1873 in Darlington), Mary Elizabeth (1876 in Darlington), Matthew Jackson (1878 in Middlesbro) and [John George](robson_john_george) (1884 in Workington).
 
 Their daughter Margaret died aged 5, on 31st December 1878 in Darlington.
 
