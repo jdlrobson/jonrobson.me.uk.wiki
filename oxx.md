@@ -1,0 +1,1 @@
+John Oxx married Frances Ladbrook. He had one child that I am aware of - John Oxx, who's granddaughter, [Mary Holder](oxx_mary_holder) married into the [Robson](robson) family.
