@@ -18,7 +18,7 @@ John Thomas (known as Jack) married a lady called Dorothy. They had six children
 
 Jane Ann, married Christopher Hill Hodgson (a grocer and part time photographer) and had four children, William Robson Hodgson (WRH), Norah, Ena and Mary. All are pictured in the photo above.
 
-![Family portrait of William and family sent to New Zealand in the 1920's.](https://user-images.githubusercontent.com/148752/59964472-3e082700-94f9-11e9-8884-af2361d90131.png)
+![Family portrait of William and family sent to New Zealand in the 1920's (golden wedding).](https://user-images.githubusercontent.com/148752/59964472-3e082700-94f9-11e9-8884-af2361d90131.png)
 
 
 Isabella married a Garrow and had one child (Ella).
