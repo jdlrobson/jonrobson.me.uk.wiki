@@ -1,4 +1,4 @@
-According to The Consett Guardian he was born at Jarrow, on 19th March 1830 and died nearing his 85th year. He spent his boyhead in Gateshead. His father was [Adam Jackson](family_jackson_adam) who was a mason and built many houses in Jarrow.
+According to The Consett Guardian he was born at Jarrow, on 19th March 1830 and died nearing his 85th year. He spent his boyhead in Gateshead. His father was [Adam Jackson](jackson_adam) who was a mason and built many houses in Jarrow.
 
 He died at his residence 8 Victoria Avenue, Whitley Bay. His son Robert Jackson Junior received the news at Consett.
 
