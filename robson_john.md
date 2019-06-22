@@ -1,5 +1,7 @@
 The [Robson family tree](http://jdlrobson.com/familytree/John%20Robson.html) can be traced back 6 generations from myself to John Robson in 1791.
 
+# John Robson
+
 John Robson was born in 1791.
 
 He married Jane Watson, in approximately 1819 (a marriage is registered on 12th March 1820 which may be theirs).  Jane was born in 1798 in Hacey, Northumberland, England. I know very little about her heritage.
