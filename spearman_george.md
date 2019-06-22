@@ -1,3 +1,5 @@
+# George Spearman
+
 George was born in 1760 to Gilbert Illegy SPEARMAN and Anna Clark
 
 He married Hannah Woodhouse in 12th June 1763.
