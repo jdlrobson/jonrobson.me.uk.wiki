@@ -4,7 +4,7 @@ As the digital member of my family all the masses of research collected by my fa
 ![My grandmother, Frieda Gartside. I did meet her, but she died when I was young.](https://user-images.githubusercontent.com/148752/59962522-882fdf00-94de-11e9-94be-738ae937317d.png)
 
 ## Hunter's and Gartsides
-On my mother's side, I come from the [Hunter](hunter) and [Gartside](gartside) clan. 
+On my mother's side, I come from the [Hunter](hunter) and [Gartside](gartside) clan. My grandparents were [Herbert Hunter](hunter_herbert) and [Frieda Gartside](gartside_frieda). 
 
 ![My grandmother, Joan Bagg. Lost to us in April 2013 but never forgotten!](https://user-images.githubusercontent.com/148752/59962567-28860380-94df-11e9-929c-b22d64cccb4d.png)
 
