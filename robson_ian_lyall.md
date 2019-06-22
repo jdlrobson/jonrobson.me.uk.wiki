@@ -1,6 +1,6 @@
-Son of [John George Robson](robson_john_george) and [Violet Evelyn Brew](brew_violet_evelyn).
-
 # Ian Lyall Robson
+
+Son of [John George Robson](robson_john_george) and [Violet Evelyn Brew](brew_violet_evelyn).
 
 Ian Lyall Robson born in 1928 in Port Talbot, married [Joan](bagg_joan) on the 20th February 1954 (which would soon become my birthday).
 
