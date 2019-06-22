@@ -1,3 +1,5 @@
+# Woodhouse Spearman
+
 Woodhouse was the daughter of Hannah Woodhouse and [George Spearman](spearman_george). She was born in Newcastle in July 1787 (12.05pm - but I have lost the date!).
 
 Woodhouse married [John Oxx](oxx_john) at All Saints, Newcastle Upon Tyne, Northumberland, England with whom she had nine children.
