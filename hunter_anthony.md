@@ -1,6 +1,6 @@
 # Anthony John Hunter
 
-Son of Herbert Hunter and Frieda Gartside.
+Son of [Herbert Hunter](hunter_herbert) and [Frieda Gartside](gartside_frieda).
 
 _(Words by his sister Kathryn Ann)_
 Our brother Anthony was kind, intelligent, handsome, funny, a brave adventurer and very, very charming. He was the first born child; son of Herbert and Freda, brother to Kathryn, Richard and Julia.
