@@ -2,7 +2,7 @@ Son of [John Robson](robson_john) and Jane Watson.
 
 Robert Robson was born on the 7th January 1820 in in Plessey, Newcastle, Northumberland, England (Plessey being an area of Stannington). The birth date given (of January 7th) was found on family tree passed down.
 
-In 1842 (15th May), aged 22, he married Mary Holder Oxx, a dress maker (aged 28). His marriage was registered in Newcastle on Tyne sup-registras district to Mary Holder Oxx. They married at the All-Saints Church.
+In 1842 (15th May), aged 22, he married [Mary Holder Oxx](oxx_mary_holder), a dress maker (aged 28). His marriage was registered in Newcastle on Tyne sup-registras district to Mary Holder Oxx. They married at the All-Saints Church.
 
 They had six children. Their first child was born in 1843 [John George Robson](robson_john_george_1843) (my great great grandfather). William Isaac (1845), Harriett Jane (1846), Hannah Mary Augusta (1849), Robert Amos (1851) and Frances Isabell Woodhouse (1854) followed.
 
