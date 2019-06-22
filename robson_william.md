@@ -16,7 +16,7 @@ They had nine known children - the first two were born in Blythe, Northumberland
 
 John Thomas (known as Jack) married a lady called Dorothy. They had six children - all pictured below - Harry, Dorothy (Dot), Jennie, Winnie, Arthur (also pictured above) and Bertha.
 
-Jane Ann, married Christopher Hill Hodgson (a grocer and part time photographer) and had four children, William Robson Hodgson (WRH), Norah, Ena and Mary. All are pictured in the photo above.
+Jane Ann, married [Christopher Hill Hodgson](hodgson_christopher_hill) (a grocer and part time photographer) and had four children, William Robson Hodgson (WRH), Norah, Ena and Mary. All are pictured in the photo above.
 
 ![Family portrait of William and family sent to New Zealand in the 1920's (golden wedding).](https://user-images.githubusercontent.com/148752/59964472-3e082700-94f9-11e9-8884-af2361d90131.png)
 
