@@ -18,6 +18,7 @@ John George lived in in Middlesbro, Darlington and Workington in his early life.
 
 The Rolling Mills were involved in the production of puddled iron, the re-rolling of steel bars and the manufacture of special sections. Along with other firms in town, it made Darlington important enough to attract foreign visitors. The Chinese Imperial commissioners visited in April 1906
 
-By 1901, he had moved to Wales. The 1901 census shows him living with daughter Mary J, wife (Martha J) and a servant Maud Lloyd. Interestingly, sons Robert and Matthew are living at Culla House, Pembrey, Llanelly, East Carmarthen as boarders in a house owned by LLoyd. Probably not related, but I wondered if this was any relation to the servant.
+By 1901, he had moved to Wales. The 1901 census shows him living with daughter Mary J, wife (Martha J) and a servant Maud Lloyd. Interestingly, sons Robert and Matthew are living at [Culla House](Culla House), Pembrey, Llanelly, East Carmarthen as boarders in a house owned by LLoyd. Probably not related, but I wondered if this was any relation to the servant.
+
 
 John George died 19th April 1923 in Port Talbot and was buried at the Chapel of Ease.
