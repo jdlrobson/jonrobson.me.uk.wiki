@@ -1,4 +1,4 @@
-![Culla House, Trimsanen](https://user-images.githubusercontent.com/148752/59979385-24410f80-95df-11e9-9051-cfdf8dcf75d6.jpg)
+![Culla House, Trimsaren](https://user-images.githubusercontent.com/148752/59979385-24410f80-95df-11e9-9051-cfdf8dcf75d6.jpg)
 
 According to this photo with notes on the back (I assume from my grandfather but possibly my father) "Grandpa and Grandma Robson's home. While here my father went to the famous [Lewis School Pengram](https://en.wikipedia.org/wiki/Lewis_School%2C_Pengam)".
 
